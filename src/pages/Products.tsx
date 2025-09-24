@@ -68,7 +68,7 @@ const Products: React.FC = () => {
     {
       name: 'Bots de Atención con IA',
       description: 'Ofrece soporte instantáneo, califica leads y optimiza la experiencia de tus clientes 24/7 con chatbots inteligentes diseñados a la medida de tu negocio.',
-      image: 'https://source.unsplash.com/tPX-Tzm_0RY',
+      image: 'https://plus.unsplash.com/premium_photo-1675793714917-dd0f7efc0165?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       features: ['Soporte 24/7', 'Calificación de Leads', 'Diseño a Medida', 'IA Conversacional'],
       technologies: ['Dialogflow', 'Rasa', 'Python', 'Node.js'],
       rating: 4.9,
@@ -88,7 +88,7 @@ const Products: React.FC = () => {
     {
       name: 'Agentes de Voz con IA',
       description: 'Automatiza llamadas, gestiona campañas y ofrece una experiencia de voz humana y natural a escala. Transforma tu contact center y tus operaciones de marketing.',
-      image: 'https://source.unsplash.com/KDBWMSq9wh0',
+      image: 'https://images.unsplash.com/photo-1583484963886-cfe2bff2945f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       features: ['Llamadas Automatizadas', 'Voz Natural', 'Gestión Campañas', 'Análisis Sentimiento'],
       technologies: ['Google Speech-to-Text', 'Amazon Polly', 'Twilio', 'Python'],
       rating: 4.8,
