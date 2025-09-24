@@ -115,8 +115,7 @@ const Contact: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-gray-900">Teléfono</h3>
-                    <p className="text-gray-600">+1 (555) 123-4567</p>
-                    <p className="text-gray-600">+1 (555) 987-6543</p>
+                    <p className="text-gray-600">0000000000</p>
                   </div>
                 </div>
 
@@ -126,8 +125,12 @@ const Contact: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-gray-900">Oficina</h3>
-                    <p className="text-gray-600">123 Tech Street</p>
-                    <p className="text-gray-600">San Francisco, CA 94107</p>
+                    <p className="text-gray-600">Av. León Febres Cordero Km 14.5</p>
+                    <p className="text-gray-600">vía Aurora – Samborondon</p>
+                    <div className="mt-2">
+                      <h4 className="font-medium text-gray-900 text-sm">Horario</h4>
+                      <p className="text-gray-600 text-sm">LUN-VIE 8H30 – 17H30</p>
+                    </div>
                   </div>
                 </div>
               </div>

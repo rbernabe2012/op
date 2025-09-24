@@ -1,5 +1,6 @@
 import React from 'react';
 import { Mail, Phone, MapPin, Github, Linkedin, Twitter, Clock, Award } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import Logo from './Logo';
 
 const Footer: React.FC = () => {
@@ -43,11 +44,11 @@ const Footer: React.FC = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Soluciones</h3>
             <ul className="space-y-2 text-gray-300">
-              <li><a href="#" className="hover:text-blue-400 transition-colors">Contact Center</a></li>
-              <li><a href="#" className="hover:text-blue-400 transition-colors">Network Solutions</a></li>
-              <li><a href="#" className="hover:text-blue-400 transition-colors">IT Open Source</a></li>
-              <li><a href="#" className="hover:text-blue-400 transition-colors">Telefonía IP</a></li>
-              <li><a href="#" className="hover:text-blue-400 transition-colors">Managed Services</a></li>
+              <li><Link to="/productos" className="hover:text-blue-400 transition-colors">Contact Center</Link></li>
+              <li><Link to="/productos" className="hover:text-blue-400 transition-colors">Network Solutions</Link></li>
+              <li><Link to="/productos" className="hover:text-blue-400 transition-colors">IT Open Source</Link></li>
+              <li><Link to="/productos" className="hover:text-blue-400 transition-colors">Telefonía IP</Link></li>
+              <li><Link to="/productos" className="hover:text-blue-400 transition-colors">Managed Services</Link></li>
             </ul>
           </div>
 
@@ -61,18 +62,17 @@ const Footer: React.FC = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="w-4 h-4 text-blue-400" />
-                <span className="text-sm">+1 (555) 123-4567</span>
+                <span className="text-sm">0000000000</span>
               </div>
-              <div className="flex items-center space-x-3">
-                <MapPin className="w-4 h-4 text-blue-400" />
-                <span className="text-sm">San Francisco, CA</span>
+              <div className="flex items-start space-x-3">
+                <MapPin className="w-4 h-4 text-blue-400 mt-1" />
+                <span className="text-sm">Av. León Febres Cordero Km 14.5 vía Aurora – Samborondon</span>
               </div>
             </div>
             
             <div className="mt-6">
               <h4 className="text-sm font-semibold text-gray-300 mb-2">Horarios</h4>
-              <p className="text-sm text-gray-400">Lun - Vie: 8:00 AM - 6:00 PM</p>
-              <p className="text-sm text-gray-400">Sab: 9:00 AM - 2:00 PM</p>
+              <p className="text-sm text-gray-400">LUN-VIE 8H30 – 17H30</p>
             </div>
           </div>
         </div>

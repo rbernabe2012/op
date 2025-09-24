@@ -10,8 +10,7 @@ const Header: React.FC = () => {
   const navItems = [
     { path: '/', label: 'Inicio' },
     { path: '/productos', label: 'Productos' },
-    { path: '/nosotros', label: 'Nosotros' },
-    { path: '/contacto', label: 'Contacto' }
+    { path: '/nosotros', label: 'Nosotros' }
   ];
 
   const isActive = (path: string) => location.pathname === path;
@@ -25,21 +24,35 @@ const Header: React.FC = () => {
           </Link>
 
           {/* Desktop Navigation - Moved to right */}
-          <nav className="hidden md:flex space-x-8 ml-auto">
-            {navItems.map((item) => (
-              <Link
-                key={item.path}
-                to={item.path}
-                className={`px-3 py-2 text-sm font-medium transition-colors duration-200 ${
-                  isActive(item.path)
-                    ? 'text-blue-600 border-b-2 border-blue-600'
-                    : 'text-gray-600 hover:text-blue-600'
-                }`}
-              >
-                {item.label}
-              </Link>
-            ))}
-          </nav>
+          <div className="hidden md:flex items-center space-x-8 ml-auto">
+            <nav className="flex space-x-6">
+              {navItems.map((item) => (
+                <Link
+                  key={item.path}
+                  to={item.path}
+                  className={`px-3 py-2 text-sm font-medium transition-colors duration-200 ${
+                    isActive(item.path)
+                      ? 'text-blue-600 border-b-2 border-blue-600'
+                      : 'text-gray-600 hover:text-blue-600'
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </nav>
+            
+            {/* Contact Button with palette styling */}
+            <Link
+              to="/contacto"
+              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 border ${
+                location.pathname === '/contacto'
+                  ? 'bg-blue-600 text-white border-blue-600'
+                  : 'bg-gradient-to-r from-blue-50 to-cyan-50 text-blue-700 border-blue-200 hover:bg-gradient-to-r hover:from-blue-100 hover:to-cyan-100 hover:border-blue-300'
+              }`}
+            >
+              Contacto
+            </Link>
+          </div>
 
           {/* Mobile menu button */}
           <div className="md:hidden">
@@ -70,6 +83,17 @@ const Header: React.FC = () => {
                   {item.label}
                 </Link>
               ))}
+              <Link
+                to="/contacto"
+                onClick={() => setIsMenuOpen(false)}
+                className={`block px-3 py-2 text-base font-medium transition-colors duration-200 ${
+                  location.pathname === '/contacto'
+                    ? 'text-blue-600 bg-blue-50'
+                    : 'text-gray-600 hover:text-blue-600 hover:bg-blue-50'
+                }`}
+              >
+                Contacto
+              </Link>
             </div>
           </div>
         )}
