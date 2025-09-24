@@ -8,7 +8,7 @@ const Products: React.FC = () => {
     {
       name: 'Contact Center Suite',
       description: 'Plataforma completa de call center con automatización de campañas, integración CRM y capacidades de llamadas robotizadas para ventas y soporte.',
-      image: 'https://images.unsplash.com/photo-1553484771-371a605b060b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1556740758-90de374c12ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       features: ['Campañas Automáticas', 'CRM Integrado', 'Llamadas Robot', 'Reportes en Tiempo Real'],
       technologies: ['Asterisk', 'FreePBX', 'MySQL', 'PHP'],
       rating: 4.8,
@@ -18,7 +18,7 @@ const Products: React.FC = () => {
     {
       name: 'Network Management Pro',
       description: 'Suite completa para administración de equipos Cisco, Firepower, Mikrotik y switches con configuración automatizada y monitoreo.',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       features: ['Config Cisco', 'Firepower Security', 'Mikrotik Admin', 'Switch Management'],
       technologies: ['SNMP', 'SSH', 'Telnet', 'API REST'],
       rating: 4.9,
@@ -28,7 +28,7 @@ const Products: React.FC = () => {
     {
       name: 'Zabbix Monitoring Suite',
       description: 'Solución completa de monitoreo con Zabbix, integración con Telegram, WhatsApp, SMS y dashboards personalizados para infraestructura IT.',
-      image: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       features: ['Monitoreo 24/7', 'Alertas Móviles', 'Dashboards', 'API Integration'],
       technologies: ['Zabbix', 'PostgreSQL', 'Grafana', 'Python'],
       rating: 4.7,
@@ -38,7 +38,7 @@ const Products: React.FC = () => {
     {
       name: 'GLPI Helpdesk Enterprise',
       description: 'Sistema completo de gestión de tickets y casos con GLPI y OTOBO, ideal para departamentos de IT y soporte técnico empresarial.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1573497491208-6b1acb260507?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       features: ['Gestión Tickets', 'Inventario TI', 'SLA Management', 'Reportes'],
       technologies: ['GLPI', 'OTOBO', 'Apache', 'MariaDB'],
       rating: 4.6,
@@ -48,7 +48,7 @@ const Products: React.FC = () => {
     {
       name: 'CRM & Marketing Suite',
       description: 'Plataforma integrada de CRM con capacidades de SMS masivo, chatbots inteligentes y agentes virtuales para potenciar ventas.',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       features: ['CRM Completo', 'SMS Masivo', 'Chatbots', 'IA Cognitiva'],
       technologies: ['SuiteCRM', 'Node.js', 'API WhatsApp', 'Python AI'],
       rating: 4.8,
@@ -58,11 +58,41 @@ const Products: React.FC = () => {
     {
       name: 'Asterisk IP-PBX Complete',
       description: 'Central telefónica IP completa basada en Asterisk/FreePBX con integración Grandstream y capacidades empresariales avanzadas.',
-      image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1584433144859-1fc3ab64a957?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       features: ['Central IP', 'IVR Avanzado', 'Grabaciones', 'Reportes CDR'],
       technologies: ['Asterisk', 'FreePBX', 'Issabel', 'Grandstream'],
       rating: 4.9,
       downloads: '4K+',
+      link: '#'
+    },
+    {
+      name: 'Bots de Atención con IA',
+      description: 'Ofrece soporte instantáneo, califica leads y optimiza la experiencia de tus clientes 24/7 con chatbots inteligentes diseñados a la medida de tu negocio.',
+      image: 'https://images.unsplash.com/photo-1555255707-c07969078b63?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      features: ['Soporte 24/7', 'Calificación de Leads', 'Diseño a Medida', 'IA Conversacional'],
+      technologies: ['Dialogflow', 'Rasa', 'Python', 'Node.js'],
+      rating: 4.9,
+      downloads: '1.2K+',
+      link: '#'
+    },
+    {
+      name: 'Plataforma SaaS Multiagente',
+      description: 'Gestiona todas tus conversaciones de WhatsApp, Instagram y Facebook Messenger desde una única bandeja de entrada colaborativa para tu equipo.',
+      image: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      features: ['Bandeja Unificada', 'Colaboración Equipo', 'WhatsApp & Instagram', 'Facebook Messenger'],
+      technologies: ['React', 'Node.js', 'WebSocket', 'Meta API'],
+      rating: 4.7,
+      downloads: '900+',
+      link: '#'
+    },
+    {
+      name: 'Agentes de Voz con IA',
+      description: 'Automatiza llamadas, gestiona campañas y ofrece una experiencia de voz humana y natural a escala. Transforma tu contact center y tus operaciones de marketing.',
+      image: 'https://images.unsplash.com/photo-1534279211346-62a69f87737e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      features: ['Llamadas Automatizadas', 'Voz Natural', 'Gestión Campañas', 'Análisis Sentimiento'],
+      technologies: ['Google Speech-to-Text', 'Amazon Polly', 'Twilio', 'Python'],
+      rating: 4.8,
+      downloads: '500+',
       link: '#'
     }
   ];
@@ -84,7 +114,7 @@ const Products: React.FC = () => {
         </div>
       </div>
 
-      {/* Products Grid */}
+      {/* Products Grid - Updated to lg:grid-cols-3 */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {products.map((product, index) => (
@@ -93,7 +123,7 @@ const Products: React.FC = () => {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
-              className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+              className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col"
             >
               {/* Product Image */}
               <div className="relative h-48 overflow-hidden">
@@ -109,7 +139,7 @@ const Products: React.FC = () => {
               </div>
 
               {/* Product Content */}
-              <div className="p-6">
+              <div className="p-6 flex flex-col flex-grow">
                 <div className="flex items-center justify-between mb-3">
                   <h3 className="text-xl font-bold text-gray-900">{product.name}</h3>
                   <div className="flex items-center space-x-1 text-gray-500">
@@ -118,7 +148,7 @@ const Products: React.FC = () => {
                   </div>
                 </div>
 
-                <p className="text-gray-600 mb-4 leading-relaxed">
+                <p className="text-gray-600 mb-4 leading-relaxed flex-grow">
                   {product.description}
                 </p>
 
@@ -153,7 +183,7 @@ const Products: React.FC = () => {
                 </div>
 
                 {/* Action Buttons */}
-                <div className="flex space-x-3">
+                <div className="flex space-x-3 mt-auto">
                   <Link
                     to="/contacto"
                     className="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg text-sm font-medium transition-colors duration-200 text-center"
