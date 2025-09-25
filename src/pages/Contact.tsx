@@ -115,7 +115,7 @@ const Contact: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-gray-900">Teléfono</h3>
-                    <p className="text-gray-600">0000000000</p>
+                    <p className="text-gray-600">046027512</p>
                   </div>
                 </div>
 
